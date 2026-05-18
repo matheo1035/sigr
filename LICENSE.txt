@@ -1,0 +1,13 @@
+MIT License
+
+Copyright (c) 2026 Mateo Neisa Arango
+
+Se concede permiso, de forma gratuita, a cualquier persona que obtenga
+una copia de este software, para usar, copiar, modificar, fusionar,
+publicar, distribuir y sublicenciar el software, sujeto a las siguientes
+condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluirán
+en todas las copias o porciones sustanciales del software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO.
